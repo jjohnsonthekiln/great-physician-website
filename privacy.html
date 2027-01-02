@@ -212,9 +212,10 @@
 
     <h3>2a. Counseling Conversations</h3>
     <div class="highlight-box">
-      <p>By default, your conversations are private and are not stored. Each chat displays a green shield: while it is on (the default for users who are not signed in), your messages are never written to our database — when you close the conversation, it is gone, and no one at The Kiln Ministries can read it.</p>
+      <p>By default, your conversations are private and are not stored. Each chat displays a green shield: while it is on (the default for users who are not signed in), your messages are never written to our database — when you close the conversation, we keep no copy of it, and no one at The Kiln Ministries can read it.</p>
     </div>
-    <p>When you use the counseling or research features of the App, your messages are processed in real time to generate a response. In private mode, conversation content is not stored in any database and is not retained after your session ends.</p>
+    <p>When you use the counseling or research features of the App, your messages are processed in real time to generate a response. In private mode, we do not store conversation content in our database or keep it after your session ends.</p>
+    <p>Private mode means we do not store your conversation. The AI companies that process your messages (see Section 6) may keep them for a limited time, usually up to 30 days, for safety and abuse monitoring.</p>
     <p>Conversations are stored in our secure database only when you allow it — by turning the shield off, or by signing in (any signed-in user, free or Pro, can save conversations and return to them; signed-in conversations start with storage on, and the shield still turns storage off for any conversation). Stored conversations you have not saved to your private library are automatically deleted after 7 days; conversations you save are retained until you delete them.</p>
     <p>If you choose to report one of the AI's replies, that reply, the reason you pick, and any note you add are emailed to us so we can review it. This applies in private mode too. Your own messages and your account are not included, though the reply itself may repeat things you said.</p>
 
@@ -233,10 +234,14 @@
     <p>If a discipler (a Great Physician Pro user) invites you to complete Discipleship Lessons, you may submit your written answers to them through the App using a private invite link. You do not create an account, and we do not ask for your name, email address, or other identifying details — the invite link is the only identifier. When you tap "Submit to my discipler," the answers you typed for that lesson are stored in our secure database and made visible to the discipler who invited you, so they can walk with you through the material. Lessons you have not submitted remain only on your own device. Your discipler can revoke the invite link at any time.</p>
 
     <h3>2e. Device and Usage Data</h3>
-    <p>We may collect standard technical data such as device type, operating system version, and app usage patterns. This data is used solely for maintaining and improving the App and is not linked to any personal information.</p>
+    <p>We count how many conversations take place each day, without recording what was said or who took part. The service that delivers app updates receives your operating system and a random ID for each installation of the App. We do not use analytics or advertising trackers in the App.</p>
 
     <h3>2f. Great Physician Pro Accounts</h3>
     <p>Great Physician Pro is free for counselors and pastors. To use it you create an account using an email address and tell us whether you serve as a counselor or a pastor and the name of your church or ministry. We store this to provide and secure the service and to confirm that Pro is used by those it is meant for; we do not share it. Pro collects no payment details. If you subscribed to Pro before it became free, your payment was processed by Stripe, our third-party payment processor, and the limited billing records from that subscription (such as its status and the email used at checkout) remain with us and with Stripe; we never stored your full payment-card details.</p>
+    <p>If you use Pro, we store what you enter or upload to provide the service: counselee names, email addresses and phone numbers; session transcripts and notes; homework and who it was sent to; and your documents and saved searches. Please tell the people you counsel that you keep these records, and enter only what you need.</p>
+
+    <h3>2g. News List</h3>
+    <p>If you join our news list, we store your email address to send you updates. You can unsubscribe at any time.</p>
   </div>
 
   <div class="divider"></div>
@@ -251,6 +256,8 @@
       <li>Provide the biblical counseling and Bible study experience within the App</li>
       <li>Maintain and improve the App's performance and reliability</li>
       <li>Facilitate group Bible study participation</li>
+      <li>Provide the Pro tools to the counselors and pastors who use them</li>
+      <li>Send news and updates to people who join our news list</li>
       <li>Comply with legal obligations if required by law</li>
     </ul>
     <p>We do not sell, rent, or share your information with third parties for marketing or commercial purposes.</p>
@@ -286,10 +293,12 @@
     <div class="gold-line"></div>
     <p>The App uses the following third-party services to operate:</p>
     <ul>
-      <li><strong>Anthropic (Claude AI)</strong> — powers the AI counseling responses</li>
-      <li><strong>OpenAI</strong> — used for document embedding in our knowledge base</li>
-      <li><strong>Supabase</strong> — secure database storage for Inductive Bible Study data</li>
+      <li><strong>Anthropic (Claude AI)</strong> — generates the AI responses. It receives your messages and, in Pro, the transcripts and documents you ask it to work with</li>
+      <li><strong>OpenAI</strong> — turns your messages and uploaded library documents into a searchable form, so we can find relevant passages</li>
+      <li><strong>Supabase</strong> — stores accounts, saved conversations, Bible study data, and Pro records</li>
       <li><strong>Railway</strong> — cloud hosting infrastructure</li>
+      <li><strong>Resend and Twilio</strong> — deliver the emails and text messages sent through the App</li>
+      <li><strong>Expo</strong> — delivers app updates, using a random ID for each installation</li>
       <li><strong>Stripe</strong> — processed Great Physician Pro subscription payments before Pro became free; we do not receive or store full payment-card details</li>
     </ul>
     <p>Each of these services has its own privacy policy. We encourage you to review them. We have selected these services based on their security standards and do not authorize them to use your data for their own purposes beyond what is necessary to operate the App.</p>
@@ -302,7 +311,7 @@
     <span class="section-number">Section 7</span>
     <h2>Data Retention</h2>
     <div class="gold-line"></div>
-    <p>Counseling conversations in private mode (the default when you are not signed in) are not retained — they exist only in memory during your session and are permanently discarded when the session ends. When you allow storage, unsaved conversations are automatically deleted after 7 days, and conversations saved to your library are retained until you delete them. You may request deletion of any stored data at any time by contacting support@thekiln.org.</p>
+    <p>Counseling conversations in private mode (the default when you are not signed in) are not stored by us — we hold them only in memory during your session and discard them when it ends. The AI companies that process your messages may keep them for a limited time, usually up to 30 days, for safety and abuse monitoring. When you allow storage, unsaved conversations are automatically deleted after 7 days, and conversations saved to your library are retained until you delete them. You may request deletion of any stored data at any time by contacting support@thekiln.org.</p>
     <p>Inductive Bible Study data (name, optional email, and study responses) is retained for as long as the study exists. You may request deletion of your study data by contacting us at the address below. We will honor deletion requests within 30 days.</p>
     <p>To delete your account and the data stored with it, see <a href="/delete-account">Delete your account</a>.</p>
   </div>
